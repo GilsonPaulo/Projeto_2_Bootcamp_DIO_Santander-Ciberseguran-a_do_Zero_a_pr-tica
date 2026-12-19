@@ -11,7 +11,7 @@ Aviso: este repositório tem finalidade exclusivamente educacional e defensiva.
 
 Estrutura do repositório
 .
-├── README.md
+├── README.md 
 ├── scripts/        # scripts do experimento em ambiente controlado
 
 
